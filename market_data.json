@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-04T21:24:48.639Z",
+  "timestamp": "2026-12-05T05:27:15.014Z",
   "BRENT": {
-    "price": 91.52,
-    "change": -4.14,
-    "pct": -4.33
+    "price": 91.63,
+    "change": -4.03,
+    "pct": -4.21
   },
   "GOLD": {
-    "price": 3808.8,
-    "change": 143,
-    "pct": 3.9
+    "price": 3820.1,
+    "change": 154.3,
+    "pct": 4.21
   },
   "VIX": {
-    "price": 21.83,
-    "change": -0.13,
-    "pct": -0.59
+    "price": 21.67,
+    "change": -0.29,
+    "pct": -1.32
   },
   "NASDAQ": {
     "price": 24186.78,

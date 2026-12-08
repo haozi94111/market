@@ -1,63 +1,63 @@
 {
-  "timestamp": "2026-12-07T09:15:44.917Z",
+  "timestamp": "2026-12-08T02:51:03.686Z",
   "BRENT": {
-    "price": 93.43,
-    "change": -1.9,
-    "pct": -1.99
+    "price": 89.45,
+    "change": -5.88,
+    "pct": -6.17
   },
   "GOLD": {
-    "price": 3818.3,
-    "change": 138.8,
-    "pct": 3.77
+    "price": 3812.3,
+    "change": 132.8,
+    "pct": 3.61
   },
   "VIX": {
-    "price": 22.07,
-    "change": 2.81,
-    "pct": 14.59
+    "price": 23.26,
+    "change": 4,
+    "pct": 20.77
   },
   "NASDAQ": {
-    "price": 24186.78,
-    "change": 57.28,
-    "pct": 0.24
+    "price": 23826.035,
+    "change": -653.17,
+    "pct": -2.67
   },
   "SP500": {
-    "price": 7297.07,
-    "change": -0.42,
-    "pct": -0.01
+    "price": 7222.54,
+    "change": -122.19,
+    "pct": -1.66
   },
   "HSI": {
-    "price": 22351.86,
-    "change": -550.57,
-    "pct": -2.4
+    "price": 22486.36,
+    "change": -314.53,
+    "pct": -1.38
   },
   "HSTECH": {
-    "price": 3502.17,
-    "change": 33.03,
-    "pct": 0.95
+    "price": 3520.37,
+    "change": 18.2,
+    "pct": 0.52
   },
   "KOSPI": {
-    "price": 5223.94,
-    "change": 2.77,
-    "pct": 0.05
+    "price": 5276.85,
+    "change": -7.73,
+    "pct": -0.15
   },
   "SKHYNIX": {
-    "price": 1239000,
-    "change": -14000,
-    "pct": -1.12
+    "price": 1242000,
+    "change": 8000,
+    "pct": 0.65
   },
   "SAMSUNG": {
-    "price": 186900,
-    "change": -1900,
-    "pct": -1.01
+    "price": 185300,
+    "change": -200,
+    "pct": -0.11
   },
   "SSEC": {
-    "price": 3600.621,
-    "change": -52.6,
-    "pct": -1.44
+    "price": 3604.6665,
+    "change": -63.09,
+    "pct": -1.72
   },
   "CSI500": {
-    "price": 6354.942,
-    "change": -60.1,
-    "pct": -0.94
+    "price": 6420.175,
+    "change": 65.23,
+    "pct": 1.03
   }
 }

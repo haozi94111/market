@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-08T11:30:54.947Z",
+  "timestamp": "2026-12-08T23:57:51.016Z",
   "BRENT": {
-    "price": 90.44,
-    "change": -2.5,
-    "pct": -2.69
+    "price": 90.67,
+    "change": -2.27,
+    "pct": -2.44
   },
   "GOLD": {
-    "price": 3810.7,
-    "change": 39.8,
-    "pct": 1.06
+    "price": 3778,
+    "change": 7.1,
+    "pct": 0.19
   },
   "VIX": {
-    "price": 22.33,
-    "change": 3.95,
-    "pct": 21.49
+    "price": 21.83,
+    "change": 3.45,
+    "pct": 18.77
   },
   "NASDAQ": {
-    "price": 23826.035,
-    "change": -653.17,
-    "pct": -2.67
+    "price": 24026.105,
+    "change": -773.94,
+    "pct": -3.12
   },
   "SP500": {
-    "price": 7222.54,
-    "change": -122.19,
-    "pct": -1.66
+    "price": 7257.08,
+    "change": -147.12,
+    "pct": -1.99
   },
   "HSI": {
     "price": 22552.78,
@@ -41,14 +41,14 @@
     "pct": 0.83
   },
   "SKHYNIX": {
-    "price": 1261000,
-    "change": 27000,
-    "pct": 2.19
+    "price": 1270000,
+    "change": 0,
+    "pct": 0
   },
   "SAMSUNG": {
-    "price": 186200,
-    "change": 700,
-    "pct": 0.38
+    "price": 187000,
+    "change": 0,
+    "pct": 0
   },
   "SSEC": {
     "price": 3639.595,

@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-17T13:50:11.746Z",
+  "timestamp": "2026-12-17T18:15:53.360Z",
   "BRENT": {
-    "price": 86.92,
-    "change": 2.14,
-    "pct": 2.52
+    "price": 87.39,
+    "change": 2.61,
+    "pct": 3.08
   },
   "GOLD": {
-    "price": 3699.6,
-    "change": 10,
-    "pct": 0.27
+    "price": 3731.2,
+    "change": 41.6,
+    "pct": 1.13
   },
   "VIX": {
-    "price": 22.18,
-    "change": -1.07,
-    "pct": -4.6
+    "price": 20.61,
+    "change": -2.64,
+    "pct": -11.35
   },
   "NASDAQ": {
-    "price": 23448.498,
-    "change": -614.88,
-    "pct": -2.56
+    "price": 24357.176,
+    "change": 1022.84,
+    "pct": 4.38
   },
   "SP500": {
-    "price": 6974.08,
-    "change": -283.99,
-    "pct": -3.91
+    "price": 7181.11,
+    "change": 134.54,
+    "pct": 1.91
   },
   "HSI": {
     "price": 21872.67,

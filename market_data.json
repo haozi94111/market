@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-20T02:59:45.206Z",
+  "timestamp": "2026-12-20T16:35:04.677Z",
   "BRENT": {
     "price": 87.8,
-    "change": 3.02,
-    "pct": 3.56
+    "change": 4.63,
+    "pct": 5.57
   },
   "GOLD": {
     "price": 3677.9,
-    "change": -11.7,
-    "pct": -0.32
+    "change": -60.2,
+    "pct": -1.61
   },
   "VIX": {
     "price": 17.39,

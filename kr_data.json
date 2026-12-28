@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T04:51:50.856Z",
+  "timestamp": "2026-12-28T07:37:27.995Z",
   "SKHYNIX": {
-    "price": 1139000,
-    "change": -39000,
-    "pct": -3.31
+    "price": 1125000,
+    "change": -53000,
+    "pct": -4.5
   },
   "SAMSUNG": {
-    "price": 180600,
-    "change": -3100,
-    "pct": -1.69
+    "price": 178900,
+    "change": -4800,
+    "pct": -2.61
   }
 }
